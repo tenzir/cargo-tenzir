@@ -1,0 +1,15 @@
+[package]
+name = "tenzir"
+version = "0.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Reserved crate name for Tenzir."
+license = "Apache-2.0"
+repository = "https://github.com/tenzir/cargo-tenzir"
+homepage = "https://tenzir.com"
+documentation = "https://docs.tenzir.com/"
+readme = "README.md"
+keywords = ["tenzir", "reserved"]
+include = ["Cargo.toml", "LICENSE", "README.md", "src/lib.rs"]
+
+[dependencies]
